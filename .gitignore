@@ -1,0 +1,302 @@
+# ==================================
+# AI Customer Support Bot - .gitignore
+# ==================================
+
+# ============================================================
+# SECRETS & ENVIRONMENT VARIABLES (NEVER COMMIT THESE!)
+# ============================================================
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+*.env
+
+# API Keys and Secrets
+secrets.json
+config_secrets.py
+
+# ============================================================
+# PYTHON
+# ============================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# ============================================================
+# VIRTUAL ENVIRONMENTS
+# ============================================================
+venv/
+ENV/
+env/
+.venv/
+.ENV/
+env.bak/
+venv.bak/
+pythonenv*/
+
+# Pipenv
+Pipfile.lock
+
+# Poetry
+poetry.lock
+
+# ============================================================
+# DATABASE FILES (DON'T COMMIT USER DATA!)
+# ============================================================
+*.db
+*.sqlite
+*.sqlite3
+customer_support.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Backup database files
+*.db.backup
+*.db.bak
+
+# ============================================================
+# IDE & EDITORS
+# ============================================================
+
+# Visual Studio Code
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+.idea/*
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Atom
+.atom/
+
+# ============================================================
+# OPERATING SYSTEM FILES
+# ============================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+.directory
+.Trash-*
+
+# ============================================================
+# LOGS & TEMPORARY FILES
+# ============================================================
+*.log
+*.log.*
+logs/
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Flask logs
+flask.log
+flask_*.log
+
+# Application logs
+app.log
+error.log
+access.log
+debug.log
+
+# ============================================================
+# JUPYTER NOTEBOOK
+# ============================================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.ipynb
+
+# ============================================================
+# DOCUMENTATION ARTIFACTS
+# ============================================================
+
+# Ignore temporary markdown files (keep only README.md)
+*_TEMP.md
+*_OLD.md
+*_BACKUP.md
+NOTES.md
+TODO.md
+SCRATCH.md
+
+# ============================================================
+# NODE MODULES (if using any JS tooling)
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ============================================================
+# STATIC FILE BUILDS (if applicable)
+# ============================================================
+static/dist/
+static/build/
+
+# ============================================================
+# CACHE & COMPILED FILES
+# ============================================================
+*.pyc
+*.pyo
+*.pyd
+.Python
+.cache/
+*.cache
+
+# Sass/SCSS cache
+.sass-cache/
+
+# ============================================================
+# MISC
+# ============================================================
+
+# Backup files
+*.bak
+*.backup
+*.old
+*~
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Patches
+*.patch
+*.diff
+
+# Performance test results
+benchmark_results/
+profiling_results/
+
+# ============================================================
+# PROJECT-SPECIFIC
+# ============================================================
+
+# Exclude session data and conversation backups
+sessions_backup/
+conversations_export/
+
+# Exclude generated reports
+reports/
+analytics/
+
+# Exclude uploaded files (if any)
+uploads/
+user_uploads/
+
+# ============================================================
+# KEEP THESE FILES (EXPLICITLY INCLUDE)
+# ============================================================
+# These are important for the project
+
+# !.env.example - This is kept by default (not in ignore list)
+# !README.md
+# !requirements.txt
+# !.gitignore

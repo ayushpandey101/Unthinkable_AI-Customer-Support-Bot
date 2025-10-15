@@ -1,0 +1,536 @@
+[
+  {
+    "id": 1,
+    "category": "Account",
+    "question": "How do I reset my password?",
+    "answer": "To reset your password: 1) Click 'Forgot Password' on the login page, 2) Enter your email address, 3) Check your email for a reset link, 4) Click the link and create a new password. The link expires in 24 hours."
+  },
+  {
+    "id": 2,
+    "category": "Account",
+    "question": "How do I update my email address?",
+    "answer": "To update your email: 1) Log into your account, 2) Go to Settings > Account Information, 3) Click 'Edit' next to your email, 4) Enter your new email and verify it through the confirmation email sent."
+  },
+  {
+    "id": 3,
+    "category": "Billing",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and bank transfers. For enterprise customers, we also offer invoice-based billing."
+  },
+  {
+    "id": 4,
+    "category": "Billing",
+    "question": "How do I cancel my subscription?",
+    "answer": "To cancel your subscription: 1) Go to Settings > Billing, 2) Click 'Manage Subscription', 3) Select 'Cancel Subscription', 4) Confirm cancellation. You'll retain access until the end of your billing period."
+  },
+  {
+    "id": 5,
+    "category": "Billing",
+    "question": "Can I get a refund?",
+    "answer": "We offer a 30-day money-back guarantee for new subscriptions. To request a refund, contact our billing team with your order number. Refunds are processed within 5-7 business days."
+  },
+  {
+    "id": 6,
+    "category": "Technical",
+    "question": "Why is the app running slowly?",
+    "answer": "Slow performance can be due to: 1) Poor internet connection - check your network, 2) Browser cache - clear your browser cache, 3) Too many open tabs - close unnecessary tabs, 4) Outdated browser - update to the latest version. If issues persist, try using a different browser."
+  },
+  {
+    "id": 7,
+    "category": "Technical",
+    "question": "Which browsers are supported?",
+    "answer": "We support the latest versions of Chrome, Firefox, Safari, and Edge. For the best experience, we recommend using Chrome or Firefox. Internet Explorer is not supported."
+  },
+  {
+    "id": 8,
+    "category": "Features",
+    "question": "How do I export my data?",
+    "answer": "To export your data: 1) Go to Settings > Data Management, 2) Click 'Export Data', 3) Select the data type and format (CSV, JSON, or PDF), 4) Click 'Generate Export'. You'll receive a download link via email within 24 hours."
+  },
+  {
+    "id": 9,
+    "category": "Features",
+    "question": "Can I integrate with third-party tools?",
+    "answer": "Yes! We offer integrations with popular tools like Slack, Google Workspace, Microsoft Teams, Salesforce, and Zapier. Visit Settings > Integrations to connect your accounts. API access is available for custom integrations."
+  },
+  {
+    "id": 10,
+    "category": "Security",
+    "question": "How do you protect my data?",
+    "answer": "We use industry-standard security measures: 256-bit SSL encryption for data in transit, AES-256 encryption for data at rest, regular security audits, SOC 2 Type II compliance, and multi-factor authentication. We never share your data with third parties without consent."
+  },
+  {
+    "id": 11,
+    "category": "Password Reset",
+    "question": "reset password",
+    "answer": "🔑 **To reset your password:**\n\n1️⃣ Click 'Forgot Password' on the login page\n2️⃣ Enter your email address\n3️⃣ Check your email for a reset link\n4️⃣ Click the link and create a new password\n\n⏰ The link expires in 24 hours. Need more help?"
+  },
+  {
+    "id": 12,
+    "category": "Password Reset",
+    "question": "didn't receive reset email",
+    "answer": "📧 **Didn't receive the reset email?**\n\nTry these steps:\n\n1️⃣ Check your spam/junk folder\n2️⃣ Verify you entered the correct email address\n3️⃣ Wait 5-10 minutes for delivery\n4️⃣ Request another reset link\n\n💡 Still nothing? Contact our support team with your username!"
+  },
+  {
+    "id": 13,
+    "category": "Password Reset",
+    "question": "reset link expired",
+    "answer": "⏰ **Password reset link expired?**\n\nNo worries! Reset links expire after 24 hours for security.\n\n**What to do:**\n✅ Return to the login page\n✅ Click 'Forgot Password' again\n✅ Request a new reset link\n✅ Use the new link within 24 hours\n\nYou've got this! 💪"
+  },
+  {
+    "id": 14,
+    "category": "Password Reset",
+    "question": "password requirements",
+    "answer": "🔐 **Password Requirements:**\n\nYour password must include:\n\n✅ At least 8 characters\n✅ One uppercase letter (A-Z)\n✅ One lowercase letter (a-z)\n✅ One number (0-9)\n✅ One special character (@, #, $, %, !)\n\n🚫 Avoid using common words or personal information.\n\nStay secure! 🛡️"
+  },
+  {
+    "id": 15,
+    "category": "Password Reset",
+    "question": "change password logout",
+    "answer": "🔒 **About changing your password:**\n\nWhen you change your password, you'll be **logged out of all devices** for security.\n\n✅ You'll need to log back in with your new password on each device\n✅ This ensures unauthorized users can't remain logged in\n\n🛡️ This keeps your account extra secure!"
+  },
+  {
+    "id": 16,
+    "category": "Account Recovery",
+    "question": "update email",
+    "answer": "📧 **To update your email address:**\n\n1️⃣ Log into your account\n2️⃣ Go to Settings > Account Information\n3️⃣ Click 'Edit' next to your email\n4️⃣ Enter your new email\n5️⃣ Verify through the confirmation email sent\n\n✨ Your email will be updated once verified!"
+  },
+  {
+    "id": 17,
+    "category": "Account Recovery",
+    "question": "can't login",
+    "answer": "🔐 **Can't log in? Try these steps:**\n\n✅ Verify your username/email is correct\n✅ Check if Caps Lock is off\n✅ Clear browser cache and cookies\n✅ Try a different browser or incognito mode\n✅ Reset your password if needed\n✅ Wait 30 minutes if account is locked\n\n💡 Still having issues? Contact our support team!"
+  },
+  {
+    "id": 18,
+    "category": "Account Recovery",
+    "question": "account locked",
+    "answer": "🔒 **Account Locked?**\n\nAccounts are automatically locked after **5 failed login attempts**.\n\n**What to do:**\n⏰ Wait 30 minutes and try again\n🔑 OR click 'Forgot Password' to reset immediately\n\n⚠️ Suspect your account was compromised? Contact support immediately!"
+  },
+  {
+    "id": 19,
+    "category": "Account Recovery",
+    "question": "update profile",
+    "answer": "👤 **To update your profile information:**\n\n1️⃣ Log in and go to Settings > Profile\n2️⃣ Edit your name, phone, address, or other details\n3️⃣ Click 'Save Changes'\n\n🔒 Some changes may require email verification for security.\n\nKeep your info up to date! ✨"
+  },
+  {
+    "id": 20,
+    "category": "Account Recovery",
+    "question": "change username",
+    "answer": "✏️ **Want to change your username?**\n\n📋 Usernames can be changed **once every 90 days**\n\n**How to change:**\n1️⃣ Settings > Account Information > Username\n2️⃣ Click 'Edit'\n3️⃣ Enter your new username (must be unique)\n4️⃣ Save\n\n⚠️ Your old username becomes available for others after 30 days." 
+  },
+  {
+    "id": 21,
+    "category": "Account Recovery",
+    "question": "delete account",
+    "answer": "⚠️ **Delete Account Permanently?**\n\n**To permanently delete your account:**\n\n1️⃣ Go to Settings > Account Information\n2️⃣ Scroll to 'Delete Account'\n3️⃣ Click 'Delete' and confirm\n4️⃣ Enter your password\n5️⃣ Complete verification\n\n🚨 **This action is irreversible!** All data will be deleted within 30 days.\n\nAre you sure? We'd hate to see you go! 😢"
+  },
+  {
+    "id": 22,
+    "category": "Account Recovery",
+    "question": "forgot username",
+    "answer": "🔍 **Forgot your username?**\n\n**To recover it:**\n\n1️⃣ Click 'Forgot Username' on the login page\n2️⃣ Enter your registered email address\n3️⃣ Check your email for your username\n\n📧 Didn't receive it? Contact support with proof of identity." 
+  },
+  {
+    "id": 23,
+    "category": "Account Recovery",
+    "question": "enable 2fa",
+    "answer": "🔐 **Enable Two-Factor Authentication (2FA):**\n\n1️⃣ Go to Settings > Security\n2️⃣ Click 'Enable Two-Factor Authentication'\n3️⃣ Choose your method:\n   • 📱 SMS\n   • 🔑 Authenticator app\n   • 📧 Email\n4️⃣ Follow setup instructions\n5️⃣ Save backup codes in a safe place\n\n🛡️ 2FA adds an extra layer of security to your account!"
+  },
+  {
+    "id": 24,
+    "category": "Billing & Payments",
+    "question": "payment methods",
+    "answer": "💳 **We accept the following payment methods:**\n\n• Credit cards (Visa, MasterCard, Amex, Discover)\n• 🅿️ PayPal\n• 🍎 Apple Pay\n• 📱 Google Pay\n• 🏦 Bank transfers\n• 📄 Invoice billing (Enterprise only)\n\nUpdate your payment method in **Settings > Billing > Payment Methods** 💚"
+  },
+  {
+    "id": 25,
+    "category": "Billing & Payments",
+    "question": "cancel subscription",
+    "answer": "❌ **To cancel your subscription:**\n\n1️⃣ Go to Settings > Billing\n2️⃣ Click 'Manage Subscription'\n3️⃣ Select 'Cancel Subscription'\n4️⃣ Confirm cancellation\n\n✨ You'll retain access until the end of your billing period.\n\n😢 We're sad to see you go! Is there anything we can help with?"
+  },
+  {
+    "id": 26,
+    "category": "Billing & Payments",
+    "question": "refund",
+    "answer": "💵 **Refund Policy**\n\n✅ **30-day money-back guarantee** for new subscriptions!\n\n**To request a refund:**\n1️⃣ Contact our billing team\n2️⃣ Provide your order number\n3️⃣ Refunds processed in 5-7 business days\n4️⃣ Money returned to original payment method\n\nQuestions? We're here to help! 💚"
+  },
+  {
+    "id": 27,
+    "category": "Billing & Payments",
+    "question": "update payment method",
+    "answer": "💳 **To update your payment method:**\n\n1️⃣ Go to Settings > Billing > Payment Methods\n2️⃣ Click 'Add Payment Method' or 'Edit' next to existing method\n3️⃣ Enter new card details or select different payment option\n4️⃣ Click 'Save'\n\n✅ Your next charge will use the updated method!"
+  },
+  {
+    "id": 28,
+    "category": "Billing & Payments",
+    "question": "view invoices",
+    "answer": "📄 **To access your invoices:**\n\n1️⃣ Go to Settings > Billing > Invoice History\n2️⃣ View all past invoices with dates and amounts\n3️⃣ Click 'Download' to save as PDF\n4️⃣ Click 'Email Invoice' to send to your billing email\n\n📧 Invoices are also automatically emailed after each payment!"
+  },
+  {
+    "id": 29,
+    "category": "Billing & Payments",
+    "question": "payment declined",
+    "answer": "⚠️ **Payment Declined?**\n\n**Common reasons:**\n• 💰 Insufficient funds\n• ❌ Incorrect card details\n• 📅 Expired card\n• 🏦 Bank blocking the transaction\n• 📍 Billing address mismatch\n\n**What to do:**\n1️⃣ Contact your bank to authorize the charge\n2️⃣ Update your payment method in Settings > Billing\n\nNeed help? Contact our billing team!" 
+  },
+  {
+    "id": 30,
+    "category": "Billing & Payments",
+    "question": "switch billing cycle",
+    "answer": "🔄 **Switch Billing Cycles**\n\n**To change from monthly to annual (or vice versa):**\n\n1️⃣ Settings > Billing > Subscription Plan\n2️⃣ Click 'Change Billing Cycle'\n3️⃣ Select Annual (save up to 20%!) or Monthly\n4️⃣ Confirm\n\n💰 You'll be charged the prorated difference immediately.\n📅 Your next billing date will adjust accordingly!"
+  },
+  {
+    "id": 31,
+    "category": "Billing & Payments",
+    "question": "payment failed",
+    "answer": "⚠️ **What happens if a payment fails:**\n\n1️⃣ You'll receive an email notification\n2️⃣ We'll retry the payment after 3 days\n3️⃣ After 3 failed attempts, your account may be suspended\n4️⃣ Update your payment method to restore access\n\n💚 **No late fees** during the 10-day grace period!\n\nUpdate payment: Settings > Billing" 
+  },
+  {
+    "id": 32,
+    "category": "Billing & Payments",
+    "question": "student nonprofit discount",
+    "answer": "🎓💚 **Special Discounts Available!**\n\n**Students:** 50% off with valid .edu email\n**Nonprofits:** 25% off with verification\n\n**How to apply:**\n1️⃣ Visit our pricing page\n2️⃣ Click 'Apply for Discount'\n3️⃣ Submit verification documents\n4️⃣ Receive discount code in 2-3 business days\n\nWe're happy to support students and nonprofits! ✨"
+  },
+  {
+    "id": 33,
+    "category": "Billing & Payments",
+    "question": "upgrade downgrade plan",
+    "answer": "📊 **Change Your Plan**\n\n**To upgrade or downgrade:**\n\n1️⃣ Settings > Billing > Current Plan\n2️⃣ Click 'Change Plan'\n3️⃣ Select your new plan\n4️⃣ Confirm changes\n\n⚡ **Upgrades:** Take effect immediately (prorated charges)\n📅 **Downgrades:** Take effect at next billing cycle\n\nChange anytime! 💚"
+  },
+  {
+    "id": 34,
+    "category": "Billing & Payments",
+    "question": "add users",
+    "answer": "👥 **Add Users to Your Plan**\n\n**To add team members:**\n\n1️⃣ Go to Settings > Team Management\n2️⃣ Click 'Add User'\n3️⃣ Enter email addresses\n4️⃣ Assign roles and permissions\n\n💰 **Pricing:** $10/user/month (prorated)\n✅ Add or remove users anytime!\n\nGrow your team! 🚀" 
+  },
+  {
+    "id": 35,
+    "category": "Technical Support",
+    "question": "app slow",
+    "answer": "🐌 **App Running Slow?**\n\n**Quick fixes:**\n\n🌐 Check your internet connection\n🧹 Clear browser cache & cookies\n📑 Close unnecessary tabs\n🔄 Update to latest browser version\n🖥️ Try a different browser\n\n**Still slow?** \nTry incognito mode or check our status page.\n\nNeed more help? Contact support! 💚"
+  },
+  {
+    "id": 36,
+    "category": "Technical Support",
+    "question": "supported browsers",
+    "answer": "🌐 **Supported Browsers**\n\n**Desktop:**\n✅ Chrome (recommended)\n✅ Firefox\n✅ Safari\n✅ Edge\n❌ Internet Explorer (not supported)\n\n**Mobile:**\n📱 iOS Safari\n📱 Android Chrome\n\n💡 **Pro tip:** Keep your browser updated for the best experience!"
+  },
+  {
+    "id": 37,
+    "category": "Technical Support",
+    "question": "error message",
+    "answer": "⚠️ **Seeing an Error Message?**\n\n**Here's what to do:**\n\n1️⃣ Note the error code/message\n2️⃣ Refresh the page (F5 or Cmd+R)\n3️⃣ Clear browser cache and cookies\n4️⃣ Try incognito/private mode\n5️⃣ Check our status page for outages\n\n📸 Screenshot the error and contact support with:\n• What you were doing when it occurred\n• Browser and device info\n\nWe'll help you fix it! 🔧"
+  },
+  {
+    "id": 38,
+    "category": "Technical Support",
+    "question": "page won't load",
+    "answer": "⚠️ **Page Won't Load?**\n\n**Try these fixes:**\n\n1️⃣ Check your internet connection\n2️⃣ Refresh the page\n3️⃣ Clear browser cache and cookies\n4️⃣ Disable browser extensions temporarily\n5️⃣ Try a different browser\n6️⃣ Check if firewall/antivirus is blocking access\n7️⃣ Restart your router\n\n🔍 Still not working? Check our status page or contact support!"
+  },
+  {
+    "id": 39,
+    "category": "Technical Support",
+    "question": "files not uploading",
+    "answer": "📤 **Files Not Uploading?**\n\n**Common issues:**\n\n📏 File too large (max 100MB per file)\n📎 Unsupported file format\n🌐 Poor internet connection\n⏰ Browser timeout - try smaller files\n🚫 Ad blockers interfering\n\n**Supported formats:**\nPDF, DOC, DOCX, XLS, XLSX, JPG, PNG, GIF, ZIP\n\n💡 Try disabling ad blockers temporarily!"
+  },
+  {
+    "id": 40,
+    "category": "Technical Support",
+    "question": "clear cache",
+    "answer": "🧹 **How to Clear Browser Cache:**\n\n**Chrome:** Ctrl+Shift+Delete (Cmd+Shift+Delete on Mac)\n→ Select 'Cached images and files'\n→ Click 'Clear data'\n\n**Firefox:** Ctrl+Shift+Delete\n→ Select 'Cache'\n→ Click 'Clear Now'\n\n**Safari:** Safari menu > Clear History\n→ Select timeframe\n\n**Edge:** Ctrl+Shift+Delete\n→ Select 'Cached data'\n→ Click 'Clear'\n\nRefresh the page after clearing! 🔄"
+  },
+  {
+    "id": 41,
+    "category": "Technical Support",
+    "question": "mobile app",
+    "answer": "📲 **Mobile Apps Available!**\n\n**Download now:**\n🍎 **iOS:** App Store (requires iOS 13+)\n🤖 **Android:** Google Play (requires Android 8.0+)\n\n**Features:**\n✅ Access most features on mobile\n✅ Sync across all devices\n✅ Limited offline functionality\n\n⚠️ Some advanced features are desktop-only.\n\nTake us on the go! 🚀"
+  },
+  {
+    "id": 42,
+    "category": "Technical Support",
+    "question": "sync issues",
+    "answer": "🔄 **Sync Issues Between Devices?**\n\n**Try these fixes:**\n\n1️⃣ Verify you're logged into the same account on all devices\n2️⃣ Check internet connection on all devices\n3️⃣ Force refresh (Ctrl+Shift+R)\n4️⃣ Log out and back in on affected devices\n5️⃣ Check if sync is enabled in Settings > Preferences\n\n⏱️ Sync typically occurs within 30 seconds.\n\nStill not syncing? Contact support! 💚"
+  },
+  {
+    "id": 43,
+    "category": "Technical Support",
+    "question": "offline mode",
+    "answer": "📡 **Offline Mode**\n\n**Mobile Apps:**\n✅ View previously loaded content\n✅ Limited offline functionality\n❌ Creating/editing requires internet\n🔄 Changes sync automatically when reconnected\n\n**Desktop Browser:**\n❌ Requires constant internet connection\n\n💡 Download our mobile app for offline access!"
+  },
+  {
+    "id": 44,
+    "category": "Technical Support",
+    "question": "report bug",
+    "answer": "🐛 **Report a Bug**\n\n**Help us improve!**\n\n**To report:**\n1️⃣ Go to Help > Report a Bug\n2️⃣ Describe the issue in detail\n3️⃣ Include steps to reproduce\n4️⃣ Attach screenshots if possible\n5️⃣ Note your browser, OS, and device\n6️⃣ Submit\n\n⚡ We investigate all reports within 48 hours!\n🚨 Critical bugs are prioritized.\n\nThank you for helping us improve! 💚"
+  },
+  {
+    "id": 45,
+    "category": "Feature Help",
+    "question": "export data",
+    "answer": "📤 **Export Your Data**\n\n**To export:**\n\n1️⃣ Settings > Data Management\n2️⃣ Click 'Export Data'\n3️⃣ Select format: CSV, JSON, or PDF\n4️⃣ Choose date range (if applicable)\n5️⃣ Click 'Generate Export'\n\n📧 **Large exports:** Email link within 24 hours\n⚡ **Small files:** Immediate download\n\nTake your data anywhere! 💚"
+  },
+  {
+    "id": 46,
+    "category": "Feature Help",
+    "question": "integrations",
+    "answer": "🔗 **Third-Party Integrations**\n\n**We integrate with:**\n💬 Slack\n📧 Google Workspace\n👥 Microsoft Teams\n📊 Salesforce\n⚡ Zapier\n📋 Trello\n✅ Asana\n...and more!\n\n**Setup:** Settings > Integrations\n\n🔧 **API access & webhooks** available on Pro & Enterprise plans!\n\nConnect your favorite tools! 🚀"
+  },
+  {
+    "id": 47,
+    "category": "Feature Help",
+    "question": "share files",
+    "answer": "🤝 **Share Files & Folders**\n\n**To share:**\n\n1️⃣ Select the file or folder\n2️⃣ Click the 'Share' button\n3️⃣ Enter email addresses OR generate a shareable link\n4️⃣ Set permissions:\n   • 👁️ View only\n   • 💬 Comment\n   • ✏️ Edit\n5️⃣ Add optional expiration date\n6️⃣ Click 'Send'\n\n📧 Recipients get instant email notification!\n\nCollaborate easily! ✨"
+  },
+  {
+    "id": 48,
+    "category": "Feature Help",
+    "question": "plan comparison",
+    "answer": "📊 **Plan Comparison**\n\n**Basic - $9/month**\n• 10GB storage\n• 5 projects\n• Basic features\n\n**Pro - $29/month** ⭐ Most Popular\n• 100GB storage\n• Unlimited projects\n• Advanced features\n• Priority support\n• API access\n\n**Enterprise - Custom Pricing**\n• Unlimited storage\n• Dedicated support\n• Custom integrations\n• SSO & SLA\n\n💚 See full comparison on our pricing page!"
+  },
+  {
+    "id": 49,
+    "category": "Feature Help",
+    "question": "notifications",
+    "answer": "🔔 **Notification Settings**\n\n**Customize your notifications:**\n\n**Choose how:**\n📧 Email\n🔔 Push notifications\n📱 SMS\n\n**Choose what:**\n• Updates & mentions\n• Deadlines & reminders\n• Team activity\n• File changes\n\n**Choose when:**\n⚡ Instant\n📅 Daily digest\n📆 Weekly summary\n\n⚙️ **Setup:** Settings > Notifications\n\nStay informed your way! ✨"
+  },
+  {
+    "id": 50,
+    "category": "Feature Help",
+    "question": "customize dashboard",
+    "answer": "🎨 **Customize Your Dashboard**\n\n**Make it yours!**\n\n1️⃣ Click 'Customize' (top-right corner)\n2️⃣ Drag & drop widgets to rearrange\n3️⃣ Click '+Add Widget' to add new ones\n4️⃣ Click 'X' on widgets to remove\n5️⃣ Click 'Save Layout'\n\n**Available widgets:**\n📊 Activity feed\n📁 Recent files\n📈 Analytics\n✅ Tasks\n📅 Calendar\n...and more!\n\nCreate your perfect workspace! ✨"
+  },
+  {
+    "id": 51,
+    "category": "Feature Help",
+    "question": "create tasks",
+    "answer": "✅ **Create & Assign Tasks**\n\n**To create a task:**\n\n1️⃣ Go to Tasks section\n2️⃣ Click 'New Task'\n3️⃣ Enter title and description\n4️⃣ Set due date\n5️⃣ Assign to team members\n6️⃣ Set priority level\n7️⃣ Add tags\n8️⃣ Attach files (optional)\n9️⃣ Click 'Create'\n\n📬 Assignees receive automatic notifications!\n📊 Tasks appear on their dashboard.\n\nStay organized! 🚀" 
+  },
+  {
+    "id": 52,
+    "category": "Feature Help",
+    "question": "search",
+    "answer": "🔍 **Search Tips**\n\n**Find anything fast!**\n\n**Features:**\n📄 Full-text search in documents\n🎯 Filter by type, date, tags, owner\n🔎 Advanced operators (AND, OR, NOT)\n💾 Save frequent searches\n📁 Search within specific folders\n\n⌨️ **Quick access:**\nCtrl+K (Windows/Linux)\nCmd+K (Mac)\n\n💡 Pro tip: Use quotes for exact phrases!\n\nHappy searching! ✨"
+  },
+  {
+    "id": 53,
+    "category": "Feature Help",
+    "question": "templates",
+    "answer": "📋 **Work with Templates**\n\n**Use existing templates:**\n\n1️⃣ Click 'New' > 'From Template'\n2️⃣ Browse template library by category\n3️⃣ Preview template\n4️⃣ Click 'Use Template'\n5️⃣ Customize content\n6️⃣ Save\n\n**Create your own:**\n📝 Open any file\n📝 Click file menu > 'Save as Template'\n📝 Name it and add to your library\n\nWork smarter, not harder! 🚀"
+  },
+  {
+    "id": 54,
+    "category": "Feature Help",
+    "question": "real-time collaboration",
+    "answer": "👥 **Real-Time Collaboration**\n\n**Work together, instantly!**\n\n✨ **Features:**\n• Multiple simultaneous editors\n• See collaborators' cursors & names\n• Changes sync instantly\n• Built-in chat\n• Version history\n• Automatic conflict resolution\n\n👥 **Capacity:**\nUp to 50 editors per document (Pro/Enterprise)\n\nCollaborate like never before! 🚀"
+  },
+  {
+    "id": 55,
+    "category": "Feature Help",
+    "question": "version history",
+    "answer": "📜 **Version History**\n\n**Never lose your work!**\n\n**Access versions:**\n\n1️⃣ Open your file\n2️⃣ Click 'Version History'\n3️⃣ Browse previous versions with timestamps\n4️⃣ Preview any version\n5️⃣ Choose to:\n   • 🔄 Restore this version\n   • 📄 Make a copy\n\n💾 **Retention:**\n• Basic: 30 days\n• Pro/Enterprise: 1 year\n\nYour safety net! 🛡️"
+  },
+  {
+    "id": 56,
+    "category": "Security",
+    "question": "data security",
+    "answer": "🔐 **How We Protect Your Data**\n\n**Security measures:**\n\n🔒 256-bit SSL encryption (data in transit)\n🔐 AES-256 encryption (data at rest)\n✅ SOC 2 Type II certified\n✅ GDPR compliant\n✅ ISO 27001 certified\n🔍 Regular third-party security audits\n📱 Multi-factor authentication\n\n🚫 **We NEVER share your data** without explicit consent!\n\nYour security is our priority! 🛡️" 
+  },
+  {
+    "id": 57,
+    "category": "Security",
+    "question": "data storage location",
+    "answer": "🌍 **Data Storage & Location**\n\n**Choose where your data lives:**\n\n📍 **Available regions:**\n🇺🇸 United States (default)\n🇪🇺 European Union\n🌏 Asia-Pacific\n\n🏢 **Infrastructure:**\n• Amazon AWS & Google Cloud\n• Automatic backups\n• Redundancy across multiple locations\n• 99.9% uptime SLA\n\n⚙️ **Change region:** Settings > Data & Privacy\n\nYour data, your choice! 💚"
+  },
+  {
+    "id": 58,
+    "category": "Security",
+    "question": "gdpr compliance",
+    "answer": "🛡️ **Privacy & Compliance**\n\n**We comply with:**\n\n✅ GDPR (General Data Protection Regulation)\n✅ CCPA (California Consumer Privacy Act)\n✅ HIPAA (for healthcare customers)\n✅ Other international privacy regulations\n\n**We provide:**\n📄 Data Processing Agreement (DPA)\n📋 Detailed privacy policies\n📤 Data export capabilities\n🗑️ Right to delete data\n👥 Dedicated privacy team\n\n📧 **DPA requests:** privacy@company.com\n\nYour privacy matters! 💚"
+  },
+  {
+    "id": 59,
+    "category": "Security",
+    "question": "backups",
+    "answer": "💾 **Data Backup Policy**\n\n**Automatic backups:**\n\n🔄 **All accounts:** Every 6 hours\n⚡ **Enterprise:** Real-time continuous backups\n\n**Features:**\n🔒 Encrypted backups\n🌍 Stored in geographically separate locations\n📅 Recovery available for up to 90 days\n\n**Manual backup:**\nSettings > Data Management > Backup\n\nYour data is safe with us! 🛡️"
+  },
+  {
+    "id": 60,
+    "category": "Security",
+    "question": "unauthorized access",
+    "answer": "🚨 **Suspect Unauthorized Access?**\n\n**ACT IMMEDIATELY:**\n\n1️⃣ Change your password NOW\n2️⃣ Enable two-factor authentication\n3️⃣ Review Settings > Security > Active Sessions\n4️⃣ Log out all suspicious sessions\n5️⃣ Check Settings > Activity Log for unusual activity\n6️⃣ Contact security@company.com\n\n⚠️ **We'll help investigate and secure your account!**\n\nYour security is our top priority! 🛡️" 
+  },
+  {
+    "id": 61,
+    "category": "General",
+    "question": "greeting",
+    "answer": "👋 **Welcome! I'm here to help!** 😊\n\n**I can assist with:**\n\n🔑 Password & login issues\n💳 Billing & subscriptions\n⚙️ Account settings\n🔧 Technical support\n✨ Feature questions\n🔐 Security concerns\n\n**What can I help you with today?**\n\nType your question or choose a category! 💚"
+  },
+  {
+    "id": 62,
+    "category": "General",
+    "question": "contact support",
+    "answer": "🛟 **Contact Support**\n\n**We're here for you!**\n\n💬 **Live Chat:** Available 9am-5pm EST (Mon-Fri)\n📧 **Email:** support@company.com\n📚 **Help Center:** help.company.com\n🎥 **Video Tutorials:** tutorials.company.com\n\n**Response times:**\n⚡ **Pro/Enterprise:** Priority support (2-4 hours)\n📧 **Basic:** Email support (24-48 hours)\n\nHow can we help? 💚" 
+  },
+  {
+    "id": 63,
+    "category": "General",
+    "question": "getting started",
+    "answer": "🚀 **Getting Started Guide**\n\n**Welcome aboard!**\n\n**First steps:**\n\n1️⃣ Complete your profile (Settings > Profile)\n2️⃣ Set up two-factor authentication\n3️⃣ Explore the dashboard\n4️⃣ Create your first project\n5️⃣ Invite team members\n6️⃣ Check out our video tutorials\n\n💡 **Pro tip:** Take our 5-minute product tour!\n\n🎥 **Watch tutorials:** tutorials.company.com\n\nNeed help? I'm here! 💚" 
+  },
+  {
+    "id": 64,
+    "category": "General",
+    "question": "status",
+    "answer": "📊 **System Status**\n\n**Check our status page:**\n🌐 status.company.com\n\n**What you'll find:**\n✅ Current system status\n⚠️ Ongoing incidents\n🔧 Scheduled maintenance\n📜 Incident history\n📈 Uptime statistics\n\n**Subscribe for updates:**\n📧 Email notifications\n📱 SMS alerts\n📲 Slack/Discord webhooks\n\n🎯 **Target uptime:** 99.9%\n\nStay informed! 💚" 
+  },
+  {
+    "id": 65,
+    "category": "General",
+    "question": "thank you",
+    "answer": "💚 **You're very welcome!**\n\n**Is there anything else I can help you with?**\n\n• Password & account issues\n• Billing questions\n• Technical problems\n• Feature help\n• Security concerns\n\n**Need more assistance?**\n📧 Contact our support team\n📚 Browse our Help Center\n🎥 Watch video tutorials\n\nHappy to help anytime! 😊✨"
+  },
+  {
+    "id": 66,
+    "category": "Account",
+    "question": "How do I update my profile information?",
+    "answer": "👤 **Update Profile Information**\n\n**Here's how to update your profile:**\n\n1️⃣ Click on your avatar (top-right corner)\n2️⃣ Select **Settings** from the dropdown\n3️⃣ Go to **Account** tab\n4️⃣ Click **Edit Profile**\n\n**What you can update:**\n✅ Full name\n✅ Profile picture\n✅ Bio/Description\n✅ Job title\n✅ Company name\n✅ Phone number\n✅ Location/Timezone\n\n💡 **Tip:** Your profile changes are saved automatically!\n\n**Path:** Settings → Account → Edit Profile\n\nNeed help with something else? 😊"
+  },
+  {
+    "id": 67,
+    "category": "Account",
+    "question": "How do I change my email or username?",
+    "answer": "📧 **Change Email or Username**\n\n**To change your email address:**\n\n1️⃣ Go to **Settings** → **Account**\n2️⃣ Find the **Email** section\n3️⃣ Click **Change Email**\n4️⃣ Enter your new email address\n5️⃣ Verify via confirmation email sent to NEW email\n6️⃣ Confirm from your OLD email for security\n\n**To change your username:**\n\n1️⃣ Go to **Settings** → **Account**\n2️⃣ Find the **Username** section\n3️⃣ Click **Edit**\n4️⃣ Enter new username (3-20 characters)\n5️⃣ Click **Save Changes**\n\n⚠️ **Important Notes:**\n• Username must be unique\n• You can only change username once every 30 days\n• Email changes require verification from both old and new addresses\n\n**Path:** Settings → Account → Email/Username\n\nQuestions? I'm here to help! 💚"
+  },
+  {
+    "id": 68,
+    "category": "Security",
+    "question": "How do I manage account security settings?",
+    "answer": "🔒 **Account Security Settings**\n\n**Access Security Settings:**\nSettings → Account → Security\n\n**Available Security Options:**\n\n🛡️ **Password Management**\n• Change password\n• Password strength indicator\n• Require password on critical actions\n\n🔐 **Two-Factor Authentication (2FA)**\n• Enable/Disable 2FA\n• SMS or Authenticator app\n• Backup recovery codes\n\n📱 **Login Alerts**\n• Email notifications for new logins\n• Alert for unrecognized devices\n• Suspicious activity warnings\n\n🖥️ **Active Sessions**\n• View all logged-in devices\n• See last activity time & location\n• Remotely log out from devices\n\n🔑 **Trusted Devices**\n• Manage recognized devices\n• Revoke device access\n• Require 2FA on new devices\n\n📜 **Activity Log**\n• View login history\n• Track account changes\n• Review security events\n\n💡 **Recommended Settings:**\n✅ Enable 2FA (highest priority!)\n✅ Use a strong, unique password\n✅ Enable login alerts\n✅ Review active sessions monthly\n\n**Path:** Settings → Account → Security\n\nNeed help setting these up? Let me know! 🛡️"
+  },
+  {
+    "id": 69,
+    "category": "Security",
+    "question": "How do I configure privacy preferences?",
+    "answer": "🔐 **Privacy Preferences**\n\n**Access Privacy Settings:**\nSettings → Account → Privacy\n\n**Control Your Privacy:**\n\n👁️ **Profile Visibility**\n• Public - Anyone can see your profile\n• Connections Only - Only your connections\n• Private - Only you can see your profile\n\n📧 **Email Notifications**\n• Marketing emails (opt-in/out)\n• Product updates\n• Newsletter subscriptions\n• Weekly digests\n\n🔔 **Communication Preferences**\n• Who can message you\n• Who can see your activity\n• Who can tag you\n• Comment permissions\n\n📊 **Data Sharing**\n• Analytics and cookies\n• Third-party integrations\n• Data export options\n• Account deletion\n\n🎯 **Activity Privacy**\n• Hide your online status\n• Disable read receipts\n• Private browsing mode\n• Hide activity from feed\n\n📱 **Connected Apps**\n• View authorized applications\n• Revoke app permissions\n• Manage API access\n• OAuth connections\n\n💡 **Privacy Tips:**\n✅ Review privacy settings quarterly\n✅ Limit data sharing to essential only\n✅ Audit connected apps regularly\n✅ Use private mode for sensitive work\n\n**Path:** Settings → Account → Privacy\n\n📚 **Learn more:** Read our [Privacy Policy](privacy.company.com)\n\nQuestions about privacy? I'm here! 🔒"
+  },
+  {
+    "id": 70,
+    "category": "Security",
+    "question": "How do I enable two-factor authentication?",
+    "answer": "🔐 **Enable Two-Factor Authentication (2FA)**\n\n**Setting up 2FA is easy and highly recommended!**\n\n**Step-by-Step Setup:**\n\n1️⃣ Go to **Settings** → **Account** → **Security**\n2️⃣ Find **Two-Factor Authentication** section\n3️⃣ Click **Enable 2FA**\n4️⃣ Choose your authentication method:\n\n**Option A: Authenticator App** (Recommended)\n• Download an authenticator app:\n  - Google Authenticator\n  - Microsoft Authenticator\n  - Authy\n• Scan the QR code with your app\n• Enter the 6-digit code to verify\n\n**Option B: SMS Text Messages**\n• Enter your mobile phone number\n• Receive a verification code via SMS\n• Enter code to confirm\n\n5️⃣ **Save backup codes!** (Very Important)\n• Download or print recovery codes\n• Store them in a safe place\n• Use these if you lose access to your phone\n\n6️⃣ Click **Confirm** to activate 2FA\n\n**After enabling 2FA:**\n✅ You'll need to enter a code when logging in\n✅ Required on new devices or browsers\n✅ Can be temporarily disabled (not recommended)\n\n⚠️ **Important Security Notes:**\n• **Never share** your 2FA codes with anyone\n• Keep backup codes in a secure location\n• Update phone number if it changes\n• Use authenticator app over SMS when possible (more secure)\n\n**Troubleshooting 2FA:**\n🔹 Lost phone? Use backup recovery codes\n🔹 New phone? Disable and re-enable 2FA\n🔹 Code not working? Check device time is synced\n🔹 Can't access? Contact support with ID verification\n\n**Path:** Settings → Account → Security → Two-Factor Authentication\n\n🛡️ **Why use 2FA?**\n• 99.9% protection against account hacking\n• Extra security layer beyond passwords\n• Industry best practice\n• Required for compliance in many organizations\n\n💡 **Pro Tip:** Enable 2FA on your email account too for maximum security!\n\nNeed help with setup? I'm here to guide you! 🔒✨"
+  },
+  {
+    "id": 71,
+    "category": "Account Management",
+    "question": "edit personal information",
+    "answer": "✏️ **Edit Personal Information**\n\nTo update your personal details:\n\n**Step 1:** Go to Settings > Profile\n**Step 2:** Click 'Edit Profile'\n**Step 3:** Update the following:\n👤 Full name\n📧 Email address\n📱 Phone number\n📍 Address\n🎂 Date of birth\n🌐 Language preference\n⏰ Timezone\n**Step 4:** Click 'Save Changes'\n\n🔒 **Note:** Email changes require verification for security.\n\nKeep your info up to date! ✨"
+  },
+  {
+    "id": 72,
+    "category": "Account Management",
+    "question": "update notification preferences",
+    "answer": "🔔 **Update Notification Preferences**\n\nTo customize your notifications:\n\n**Step 1:** Go to Settings > Notifications\n**Step 2:** Choose delivery methods:\n📧 Email notifications\n🔔 Push notifications (mobile/desktop)\n📱 SMS alerts\n💬 In-app notifications\n\n**Step 3:** Select notification types:\n✅ Task assignments & updates\n💬 Comments & mentions\n📁 File changes & shares\n👥 Team activity\n💳 Billing & payment alerts\n🔐 Security alerts\n📢 Product updates\n\n**Step 4:** Set frequency:\n⚡ Instant (real-time)\n📅 Daily digest (once per day)\n📆 Weekly summary\n🔕 Disabled\n\n**Step 5:** Click 'Save Preferences'\n\n💡 **Tip:** Set different preferences for each project!\n\nStay informed your way! 💚"
+  },
+  {
+    "id": 73,
+    "category": "Account Management",
+    "question": "manage connected devices",
+    "answer": "📱 **Manage Connected Devices**\n\nView and control your devices:\n\n**Step 1:** Go to Settings > Security > Connected Devices\n**Step 2:** View all active sessions:\n🖥️ Desktop computers\n💻 Laptops\n📱 Mobile devices (iOS/Android)\n🌐 Web browsers\n\n**Device information shown:**\n• Device name & type\n• Operating system\n• Browser (if applicable)\n📍 Location (approximate)\n🕐 Last active time\n🆔 IP address\n\n**Actions available:**\n🔴 Log out - Remove specific device\n🚫 Log out all devices - Sign out everywhere\n✅ Trust device - Skip 2FA on this device\n\n⚠️ **Warning:** See something suspicious? Log out immediately and change your password!\n\nStay secure! 🛡️"
+  },
+  {
+    "id": 74,
+    "category": "Account Management",
+    "question": "review login history",
+    "answer": "📜 **Review Login History**\n\nView your account activity:\n\n**Step 1:** Go to Settings > Security > Login History\n**Step 2:** Review recent login attempts\n\n**Information displayed:**\n✅ Successful logins\n❌ Failed login attempts\n🕐 Date & time\n📍 Location (city/country)\n🔢 IP address\n🖥️ Device & browser\n\n**Filter options:**\n📅 Date range\n✅ Success/Failed only\n🌍 By location\n📱 By device type\n\n💾 **Export options:** CSV, PDF\n\n⚠️ **See unfamiliar activity?**\n• Change your password immediately\n• Enable 2FA if not already active\n• Contact security@company.com\n\n**History retention:**\n• Basic: 90 days\n• Pro/Enterprise: 1 year\n\nMonitor your account security! 🔐"
+  },
+  {
+    "id": 75,
+    "category": "Account Management",
+    "question": "enable security features",
+    "answer": "🔐 **Enable Security Features**\n\nProtect your account with these features:\n\n**1. Two-Factor Authentication (2FA)**\nSettings > Security > Two-Factor Authentication\n📱 Authenticator app (recommended)\n📧 Email verification\n📲 SMS codes\n\n**2. Login Alerts**\nSettings > Security > Login Notifications\n📧 Email alerts for new logins\n🌍 Notify on new location\n📱 Push notifications\n\n**3. Trusted Devices**\nSettings > Security > Trusted Devices\n✅ Mark frequently used devices\n🚫 Require 2FA on new devices\n\n**4. Session Timeout**\nSettings > Security > Auto Logout\n🕐 Auto logout after inactivity\n⏰ Choose timeout period (15min - 24hrs)\n\n**5. Password Requirements**\nSettings > Security > Password Policy\n🔄 Require password change every 90 days\n🚫 Prevent password reuse\n\n**6. App Permissions**\nSettings > Security > Connected Apps\n👁️ Review third-party app access\n🗑️ Revoke unused permissions\n\n**7. Backup Codes**\nSettings > Security > Backup Codes\n💾 Generate emergency access codes\n📥 Download and store securely\n\n✅ **Recommendation:** Enable all security features!\n\nStay safe! 🛡️"
+  },
+  {
+    "id": 76,
+    "category": "Account Management",
+    "question": "privacy settings",
+    "answer": "🔒 **Privacy Settings**\n\nControl your privacy:\n\n**Step 1:** Go to Settings > Privacy\n\n**Profile Visibility:**\n🌐 Public - Anyone can view\n👥 Team only - Only team members\n🔒 Private - Only you\n\n**Activity Status:**\n✅ Show when you're online\n👁️ Show what you're working on\n🕐 Show last active time\n\n**Search & Discovery:**\n🔍 Allow others to find you by email\n📧 Allow others to find you by phone\n🌐 Appear in public directory\n\n**Data Sharing:**\n📊 Share analytics data\n🎯 Personalized recommendations\n📢 Product updates & newsletters\n\n**Third-Party Access:**\n🔗 Connected integrations\n🔌 API access tokens\n🔑 OAuth applications\n\n**Step 2:** Click 'Save Privacy Settings'\n\nYour privacy, your control! 💚"
+  },
+  {
+    "id": 77,
+    "category": "Account Management",
+    "question": "change username",
+    "answer": "✏️ **Change Your Username**\n\n📅 **Policy:** Can be changed once every 90 days\n\n**Steps:**\n**Step 1:** Go to Settings > Account Information\n**Step 2:** Click 'Edit' next to Username\n**Step 3:** Enter your new username\n\n**Username requirements:**\n✅ 3-20 characters\n✅ Letters, numbers, underscores, hyphens\n✅ Must be unique\n❌ No spaces or special characters\n❌ Cannot start with a number\n\n**Step 4:** Click 'Check Availability'\n**Step 5:** If available, click 'Save'\n\n⚠️ **Important notes:**\n• Your old username becomes available for others after 30 days\n• All mentions and tags will update automatically\n• Team members will be notified of the change\n\n🕐 **Last changed:** [Shows date if applicable]\n⏰ **Next available change:** [Shows date]\n\nChoose wisely! ✨"
+  },
+  {
+    "id": 78,
+    "category": "Account Management",
+    "question": "profile picture",
+    "answer": "📸 **Update Profile Picture**\n\nTo change your profile photo:\n\n**Step 1:** Go to Settings > Profile\n**Step 2:** Click on your current profile picture\n**Step 3:** Choose an option:\n📤 Upload new photo\n📷 Take photo (mobile/webcam)\n🎨 Choose avatar\n🗑️ Remove picture\n\n**Photo requirements:**\n📏 Max size: 5MB\n📐 Recommended: 400x400px (square)\n📎 Formats: JPG, PNG, GIF\n⚠️ Must follow content guidelines\n\n**Step 4:** Crop and adjust your photo\n**Step 5:** Click 'Save'\n\n✨ **Tip:** Use a clear, professional photo for better recognition!\n\n🔄 **Note:** Changes appear immediately across all devices.\n\nLook great! 😊"
+  },
+  {
+    "id": 79,
+    "category": "Account Management",
+    "question": "language timezone",
+    "answer": "🌐 **Language & Timezone Settings**\n\nCustomize your experience:\n\n**Step 1:** Go to Settings > Preferences\n\n**Language Settings** 🗣️\nChoose your preferred language:\n• English, Español, Français, Deutsch, 日本語, 中文\n• And 20+ more languages\n\n**Timezone Settings** ⏰\nSet your timezone:\n🔍 Search by city or timezone\n🌍 Auto-detect from browser\n📍 Manual selection\n\n**Date & Time Format:**\n📅 Date format:\n• MM/DD/YYYY (US)\n• DD/MM/YYYY (UK)\n• YYYY-MM-DD (ISO)\n\n🕐 Time format:\n• 12-hour (AM/PM)\n• 24-hour\n\n📆 **First day of week:** Sunday or Monday\n\n**Step 2:** Click 'Save Preferences'\n\n✨ **Note:** All dates, times, and content will update automatically!\n\nMake it feel like home! 💚"
+  },
+  {
+    "id": 80,
+    "category": "Account Management",
+    "question": "email preferences",
+    "answer": "📧 **Email Preferences**\n\nManage your email communications:\n\n**Step 1:** Go to Settings > Email Preferences\n\n**Account & Security:**\n✅ Login alerts (recommended - cannot disable)\n✅ Password changes (recommended - cannot disable)\n🔔 Security notifications\n🔐 2FA codes\n\n**Activity & Updates:**\n📬 Daily activity summary\n📊 Weekly reports\n💬 Mentions & comments\n✅ Task assignments\n📁 File shares\n\n**Billing & Payments:**\n💳 Payment receipts\n📄 Invoices\n⚠️ Payment failures\n📢 Subscription renewals\n\n**Marketing & Product:**\n📢 Product updates & features\n🎓 Tips & tutorials\n📰 Newsletter\n🎉 Special offers\n\n**Frequency options:**\n⚡ Real-time\n📅 Daily digest (grouped)\n📆 Weekly digest\n🔕 Disabled\n\n**Step 2:** Click 'Save Email Preferences'\n\n📧 **Primary email:** [Shows your email] - Click to change\n🔕 **Unsubscribe from all:** Link at bottom (keeps security emails)\n\nStay informed! 💚"
+  },
+  {
+    "id": 81,
+    "category": "Account Management",
+    "question": "data privacy",
+    "answer": "🛡️ **Data & Privacy Controls**\n\nManage your data:\n\n**Step 1:** Go to Settings > Data & Privacy\n\n**Your Rights:**\n\n**Access Your Data:**\n👁️ View all data we store about you\n📥 Request data summary\n\n**Export Your Data:**\n📤 Download all your data\n📋 Formats: JSON, CSV, PDF\n⏱️ Available within 24 hours\n\n**Delete Your Data:**\n🗑️ Delete specific data types\n⚠️ Delete entire account\n\n**Data Retention** 📅\nChoose how long we keep:\n• Deleted files: 30 days or immediate\n• Activity logs: 90 days or 1 year\n• Version history: 30 days or 1 year\n\n**Data Location** 🌍\nChoose storage region:\n🇺🇸 United States\n🇪🇺 European Union\n🌏 Asia-Pacific\n\n**Analytics & Tracking:**\n📊 Anonymous usage analytics\n🎯 Personalization data\n🍪 Cookie preferences\n\n**Marketing Consent:**\n📧 Email marketing\n📱 SMS marketing\n📞 Phone contact\n\n**Step 2:** Click 'Save Privacy Settings'\n\n📄 **Download:** Privacy Policy, Terms of Service\n\nYour data, your control! 💚"
+  },
+  {
+    "id": 82,
+    "category": "Account Management",
+    "question": "api access",
+    "answer": "🔧 **API Access & Tokens**\n\nManage API access:\n\n**Step 1:** Go to Settings > Developers > API Access\n\n⚠️ **Availability:** Available on Pro & Enterprise plans only\n\n**Create API Token:**\n**Step 1:** Click 'Generate New Token'\n**Step 2:** Name your token (e.g., \"Mobile App\", \"Integration\")\n**Step 3:** Select permissions:\n📖 Read access\n✏️ Write access\n🗑️ Delete access\n👥 Team management\n💳 Billing access\n\n**Step 4:** Set expiration:\n• 30 days, 90 days, 1 year, Never (not recommended)\n**Step 5:** Click 'Generate'\n\n🔑 **Important:** Copy your token immediately! It won't be shown again.\n\n**Manage Tokens:**\n👁️ View active tokens\n✏️ Edit permissions\n🔄 Regenerate token\n🗑️ Revoke access\n📊 View usage statistics\n\n**Webhooks:**\n🔗 Configure webhook endpoints\n⚡ Real-time event notifications\n\n**Rate Limits:**\n📊 Pro: 1,000 requests/hour\n📈 Enterprise: 10,000 requests/hour\n\n📚 **Documentation:** api.company.com/docs\n\nBuild amazing things! 🚀"
+  },
+  {
+    "id": 83,
+    "category": "Account Management",
+    "question": "accessibility settings",
+    "answer": "♿ **Accessibility Settings**\n\nMake our platform work for you:\n\n**Step 1:** Go to Settings > Accessibility\n\n**Visual Settings:**\n🎨 **Theme & Contrast:**\n🌞 Light mode\n🌙 Dark mode\n⚫ High contrast mode\n🔄 Auto (follows system)\n\n📏 **Text Size:** Small, Medium (default), Large, Extra Large\n🔤 **Font Options:** Standard font, Dyslexia-friendly font, Increased letter spacing\n\n**Motion & Animation:**\n🎬 **Reduce Motion:**\n✅ Disable animations\n✅ Reduce transitions\n✅ Stop auto-play videos\n\n**Keyboard Navigation:**\n⌨️ **Keyboard Shortcuts:**\n✅ Enable keyboard navigation\n📋 View all shortcuts (press ?)\n⚙️ Customize shortcuts\n\n**Screen Reader:**\n📢 **Screen Reader Optimization:**\n✅ Enhanced labels\n✅ Skip navigation links\n✅ Form field descriptions\n✅ ARIA landmarks\n\n**Focus Indicators:**\n🎯 Enhanced focus outlines\n🔵 Focus highlighting\n\n**Other Options:**\n🔊 **Audio:**\n🔔 Sound notifications\n📢 Audio feedback\n🔇 Mute all sounds\n\n⏱️ **Timing:**\n⏰ Extend session timeout\n⌛ Adjust auto-save frequency\n\n**Step 2:** Click 'Save Accessibility Settings'\n\n💚 **Need more help?** Email accessibility@company.com\n\nWe're committed to accessibility for all! ✨"
+  },
+  {
+    "id": 84,
+    "category": "Account Management",
+    "question": "session management",
+    "answer": "🔐 **Session Management**\n\nControl your active sessions:\n\n**Step 1:** Go to Settings > Security > Session Management\n\n**Active Sessions:**\n\n✅ **Current session:** This device\n• Device info\n• Browser & OS\n• Location\n• Started: [timestamp]\n\n**Other Active Sessions:**\nView all other logged-in sessions\n\n🖥️ **Desktop - Chrome**\n📍 New York, USA\n🕐 5 minutes ago\n🔴 Log out\n\n💻 **Laptop - Firefox**\n📍 London, UK\n🕐 2 hours ago\n🔴 Log out\n\n📱 **Mobile - iOS App**\n📍 San Francisco, USA\n🕐 1 day ago\n🔴 Log out\n\n**Bulk Actions:**\n🚫 Log out all other sessions\n⚠️ Log out everywhere (including this device)\n\n**Session Settings:**\n\n⏰ **Auto Logout:**\nLogout after inactivity\n• 15 minutes, 30 minutes, 1 hour, 4 hours, Never\n\n🔒 **Security Options:**\n✅ Require password after logout\n✅ Clear local data on logout\n✅ Notify me of new sessions\n\n**Session History:**\n📜 View past 50 sessions\n📅 Last 30 days\n\n**Step 2:** Click 'Save Session Settings'\n\n⚠️ **Warning:** See an unfamiliar session? Log it out immediately and change your password!\n\nStay in control! 🛡️"
+  },
+  {
+    "id": 85,
+    "category": "Account Management",
+    "question": "download data",
+    "answer": "📥 **Download Your Data**\n\nGet a copy of everything:\n\n**Step 1:** Go to Settings > Data & Privacy > Download Data\n\n**What you can download:**\n\n📋 **Account Information:**\n• Profile details\n• Account settings\n• Login history\n• Connected devices\n\n📁 **Content:**\n• All files & documents\n• Projects & folders\n• Comments & annotations\n• Shared items\n\n👥 **Activity:**\n• Activity logs\n• Version history\n• Collaboration history\n• Task assignments\n\n💳 **Billing:**\n• Payment history\n• Invoices\n• Subscription details\n\n**Select what to download:**\n☑️ Select all\n☑️ Account data\n☑️ Files & documents\n☑️ Activity history\n☑️ Billing information\n\n**Choose format:**\n📋 JSON - Machine readable\n📊 CSV - Spreadsheet compatible\n📄 PDF - Human readable\n🗜️ ZIP - All files in archive\n\n📅 **Date Range:** All time (default), Last year, Last 6 months, Custom range\n\n**Privacy options:**\n☑️ Include shared items\n☑️ Include deleted items (if recoverable)\n\n**Step 2:** Click 'Request Download'\n\n**What happens next:**\n\n⏱️ **Processing time:**\n• Small accounts: Immediate download\n• Large accounts: Up to 24 hours\n\n📧 **Notification:** You'll receive an email with download link\n\n🔒 **Security:**\n• Link expires in 7 days\n• Password protected\n• Encrypted download\n\n📊 **File size:** Estimated size will be shown before download\n💾 **Storage quota:** Downloads don't count against your storage\n🔄 **Frequency:** You can request downloads once per week\n✅ **GDPR Compliant:** This is your right to data portability!\n\nTake your data anywhere! 💚"
+  },
+  {
+    "id": 86,
+    "category": "Technical Support",
+    "question": "app not loading",
+    "answer": "🚨 **App Not Loading or Crashing**\n\nTroubleshooting steps:\n\n**Quick Fixes:**\n\n1️⃣ **Refresh the Page**\n• Press Ctrl+R (Windows) or Cmd+R (Mac)\n• Try hard refresh: Ctrl+Shift+R or Cmd+Shift+R\n\n2️⃣ **Clear Browser Cache**\n\n**Chrome:**\n• Press Ctrl+Shift+Delete\n• Select \"Cached images and files\"\n• Click \"Clear data\"\n\n**Firefox:**\n• Press Ctrl+Shift+Delete\n• Check \"Cache\"\n• Click \"Clear Now\"\n\n**Safari:**\n• Safari menu > Clear History\n• Select \"all history\"\n• Click \"Clear History\"\n\n3️⃣ **Check Browser Version**\n• Update to the latest version\n• We support: Chrome 90+, Firefox 88+, Safari 14+, Edge 90+\n\n4️⃣ **Disable Browser Extensions**\n• Ad blockers may interfere\n• Try incognito/private mode\n• Disable extensions one by one\n\n5️⃣ **Check Internet Connection**\n📶 Run speed test: fast.com\n🔄 Restart your router\n✅ Try different network (mobile hotspot)\n\n**Still Not Working?**\n\n🔧 **Advanced Solutions:**\n\n**Check System Status:**\n🌐 Visit status.company.com\n📊 See if there's an outage\n\n**Try Different Browser:**\n• Chrome (recommended)\n• Firefox\n• Edge\n\n**Check Firewall/Antivirus:**\n• Whitelist our domain\n• Temporarily disable to test\n\n**Console Errors:**\n• Press F12 to open developer tools\n• Check Console tab for errors\n• Share errors with support\n\n**Device-Specific Issues:**\n\n💻 **Desktop:**\n• Restart your computer\n• Check available RAM (close other apps)\n• Update graphics drivers\n\n📱 **Mobile:**\n• Close and reopen app\n• Clear app cache (Settings > Apps)\n• Update app from store\n• Restart device\n\n**Contact Support:**\n\n📧 **Email:** support@company.com\n💬 **Live Chat:** Available 9am-5pm EST\n\n**Include:**\n• Browser/device type and version\n• Operating system\n• Error messages or screenshots\n• Steps to reproduce the issue\n\n⚡ **Emergency Workaround:**\nTry our mobile app or desktop version while we investigate!\n\nWe'll get you back up and running! 🚀"
+  },
+  {
+    "id": 87,
+    "category": "Technical Support",
+    "question": "features not working",
+    "answer": "⚠️ **Features Not Working Correctly**\n\nLet's fix this issue!\n\n**Common Feature Issues:**\n\n**1. File Upload Not Working** 📤\n\n**Check:**\n• File size under 100MB (Basic) / 5GB (Pro)\n• Supported formats: PDF, DOC, JPG, PNG, etc.\n• Browser allows file access\n\n**Solutions:**\n✅ Try smaller file size\n✅ Convert to supported format\n✅ Check browser permissions\n✅ Disable pop-up blockers\n\n---\n\n**2. Search Not Returning Results** 🔍\n\n**Solutions:**\n✅ Check spelling\n✅ Use fewer keywords\n✅ Try quotes for exact match: \"exact phrase\"\n✅ Clear search filters\n✅ Refresh search index (Settings > Advanced)\n\n---\n\n**3. Notifications Not Appearing** 🔔\n\n**Check:**\n• Notification settings enabled\n• Browser permissions granted\n• \"Do Not Disturb\" mode off\n\n**Solutions:**\n✅ Settings > Notifications > Enable all\n✅ Check browser notification settings\n✅ Reload the page\n✅ Check spam/junk folder (email)\n\n---\n\n**4. Sharing/Collaboration Issues** 👥\n\n**Check:**\n• User has correct permissions\n• Email address is correct\n• User has accepted invitation\n\n**Solutions:**\n✅ Re-send invitation\n✅ Check permission level (View/Edit/Admin)\n✅ Remove and re-add user\n✅ Check if user is blocked\n\n---\n\n**5. Export/Download Failing** 📥\n\n**Solutions:**\n✅ Check available storage space\n✅ Disable download manager extensions\n✅ Try different format (PDF instead of CSV)\n✅ Split into smaller exports\n\n---\n\n**6. Video/Audio Not Playing** 🎥\n\n**Check:**\n• Browser supports HTML5 video\n• Codec compatibility\n• Internet speed (need 5+ Mbps)\n\n**Solutions:**\n✅ Update browser\n✅ Enable hardware acceleration\n✅ Clear browser cache\n✅ Try lower quality setting\n\n---\n\n**7. Forms Not Submitting** 📝\n\n**Check:**\n• All required fields filled\n• Valid email/phone format\n• No special characters causing errors\n\n**Solutions:**\n✅ Check for error messages\n✅ Remove special characters\n✅ Try different browser\n✅ Disable auto-fill\n\n---\n\n**8. Formatting/Editor Issues** ✏️\n\n**Solutions:**\n✅ Clear formatting (Ctrl+\\)\n✅ Copy to plain text editor first\n✅ Use paste without formatting (Ctrl+Shift+V)\n✅ Switch to HTML/Markdown mode\n\n---\n\n**General Troubleshooting:**\n\n🔄 **Reset Steps:**\n1. Log out and log back in\n2. Clear browser cache and cookies\n3. Disable browser extensions\n4. Try incognito/private mode\n5. Test in different browser\n\n📊 **Check Your Plan:**\n• Some features require Pro/Enterprise\n• View plan limits: Settings > Billing\n• Upgrade if needed\n\n🆘 **Still Not Working?**\n\n**Contact Support:**\n📧 support@company.com\n💬 Live chat (9am-5pm EST)\n\n**Provide:**\n• Feature name\n• What you're trying to do\n• Error messages\n• Screenshots/screen recording\n• Browser and OS version\n\n**Check Status:**\n🌐 status.company.com - Known issues\n\nWe'll help you get it working! 💪"
+  },
+  {
+    "id": 88,
+    "category": "Technical Support",
+    "question": "sync problems",
+    "answer": "🔄 **Sync or Connection Problems**\n\nLet's get your data syncing properly!\n\n**Quick Diagnostics:**\n\n✅ **Check Connection Status:**\n• Look for sync icon in top-right corner\n• Green = Connected\n• Yellow = Syncing\n• Red = Connection issue\n\n---\n\n**Common Sync Issues:**\n\n**1. Changes Not Syncing** 📝\n\n**Immediate Fixes:**\n\n1️⃣ **Force Sync**\n• Click sync icon in toolbar\n• Or press Ctrl+S (manual save)\n• Wait for confirmation\n\n2️⃣ **Check Internet Connection**\n📶 Test: Open google.com\n🔄 Reconnect to WiFi\n✅ Check if other sites load\n\n3️⃣ **Refresh the Page**\n• Press F5 or Ctrl+R\n• Check if changes appear\n\n---\n\n**2. Sync Conflicts** ⚠️\n\n**When it happens:**\n• Editing same file from multiple devices\n• Offline edits uploaded simultaneously\n\n**Resolution:**\n\n✅ **Conflict Dialog Appears:**\n• Choose: \"Keep yours\" or \"Use server version\"\n• Or: \"Create copy\" to keep both\n\n✅ **Manual Resolution:**\n• Open conflict notification\n• Compare versions side-by-side\n• Merge changes manually\n• Delete unwanted version\n\n---\n\n**3. Files Not Appearing** 📁\n\n**Check:**\n\n✅ **Sync Status:**\nSettings > Sync > View sync queue\n\n✅ **Filters Applied:**\n• Clear search/filters\n• Check \"All Files\" view\n• Look in Archive/Trash\n\n✅ **Permissions:**\n• Verify you have access\n• Ask owner to reshare\n• Check if file was moved/deleted\n\n---\n\n**4. Slow Sync Speed** 🐌\n\n**Reasons:**\n• Large file size\n• Poor connection\n• Server load\n• Many files in queue\n\n**Solutions:**\n\n1️⃣ **Optimize Connection:**\n• Close bandwidth-heavy apps\n• Pause other downloads\n• Move closer to WiFi router\n• Switch to wired connection\n\n2️⃣ **Prioritize Files:**\n• Right-click > Sync now (priority)\n• Pause less important syncs\n\n3️⃣ **Upload in Batches:**\n• Split large uploads\n• Upload during off-peak hours\n\n---\n\n**5. Offline Mode Issues** 📵\n\n**Enable Offline Access:**\n\n1️⃣ Settings > Offline Mode\n2️⃣ Select files to keep offline\n3️⃣ Wait for download completion\n4️⃣ Toggle \"Available Offline\"\n\n**Troubleshooting:**\n• Check device storage space\n• Re-download offline files\n• Clear offline cache and retry\n\n---\n\n**6. Real-Time Collaboration Not Working** 👥\n\n**Check:**\n• All users on same document\n• WebSocket connection active (check status)\n• Firewall not blocking connections\n\n**Solutions:**\n✅ Refresh page for all users\n✅ Check browser console (F12) for errors\n✅ Ensure latest browser version\n✅ Disable VPN temporarily\n\n---\n\n**Advanced Troubleshooting:**\n\n**🔧 Reset Sync:**\n\n1. Settings > Sync > Pause Sync\n2. Clear local cache\n3. Log out and log back in\n4. Re-enable sync\n5. Wait for full sync\n\n**🌐 Check Firewall/Proxy:**\n\n**Required Ports:**\n• HTTP: 80, 443\n• WebSocket: 443\n\n**Whitelist Domains:**\n• *.company.com\n• api.company.com\n• sync.company.com\n\n**📊 Network Requirements:**\n\n• Minimum speed: 1 Mbps\n• Recommended: 5+ Mbps\n• Latency: <200ms\n\n**Test Connection:**\n🌐 tools.company.com/network-test\n\n---\n\n**Device-Specific Issues:**\n\n**💻 Desktop App:**\n• Update to latest version\n• Check background sync enabled\n• Restart sync service\n• Reinstall app if needed\n\n**📱 Mobile App:**\n• Check \"Background App Refresh\" enabled\n• Disable battery saver for app\n• Ensure auto-sync enabled\n• Check mobile data permissions\n\n---\n\n**🆘 Still Having Issues?**\n\n**Contact Support:**\n\n📧 **Email:** support@company.com\n💬 **Live Chat:** 9am-5pm EST\n\n**Include:**\n• Device/browser type\n• When issue started\n• Files affected\n• Error messages\n• Network speed test results\n\n**Temporary Workaround:**\n• Download file\n• Work locally\n• Re-upload when sync restored\n\nWe'll get your sync working smoothly! 🚀"
+  },
+  {
+    "id": 89,
+    "category": "Technical Support",
+    "question": "browser compatibility",
+    "answer": "🌐 **Browser Compatibility Issues**\n\nEnsure the best experience!\n\n**Supported Browsers:**\n\n✅ **Recommended (Best Performance):**\n\n**Google Chrome** 🟢\n• Version: 90 or newer\n• ⭐ Best overall performance\n• ⭐ Full feature support\n• ⭐ Fastest loading\n\n**Mozilla Firefox** 🟠\n• Version: 88 or newer\n• ⭐ Great performance\n• ⭐ Full feature support\n• ⭐ Strong privacy\n\n---\n\n✅ **Fully Supported:**\n\n**Microsoft Edge** 🔵\n• Version: 90 or newer (Chromium-based)\n• Full feature support\n• Good performance\n\n**Safari** 🔵\n• Version: 14 or newer (macOS, iOS)\n• Full feature support\n• Optimized for Apple devices\n\n**Opera** 🔵\n• Version: 76 or newer\n• Full feature support\n• Built-in VPN support\n\n**Brave** 🔵\n• Version: 1.24 or newer\n• Full feature support\n• Enhanced privacy\n\n---\n\n❌ **Not Supported:**\n\n**Internet Explorer** ⛔\n• All versions (discontinued by Microsoft)\n• Please upgrade to Edge or Chrome\n\n**Outdated Browsers** ⚠️\n• Chrome <90, Firefox <88, Safari <14\n• Please update for security and features\n\n---\n\n**Check Your Browser Version:**\n\n**Chrome:**\n• Menu (⋮) > Help > About Google Chrome\n• chrome://settings/help\n\n**Firefox:**\n• Menu (≡) > Help > About Firefox\n• about:support\n\n**Edge:**\n• Menu (⋯) > Help and feedback > About Microsoft Edge\n• edge://settings/help\n\n**Safari:**\n• Safari menu > About Safari\n• Apple menu > About This Mac\n\n---\n\n**Common Browser-Specific Issues:**\n\n**🟢 Chrome Issues:**\n\n**Problem: Extensions Interfering**\n✅ Open incognito mode (Ctrl+Shift+N)\n✅ Test if issue persists\n✅ Disable extensions one by one\n\n**Problem: High Memory Usage**\n✅ Close unused tabs\n✅ Disable hardware acceleration\n✅ Clear browsing data\n\n---\n\n**🟠 Firefox Issues:**\n\n**Problem: Slow Loading**\n✅ Refresh Firefox (Help > Troubleshooting)\n✅ Disable add-ons\n✅ Clear cache\n\n**Problem: Tracking Protection Blocking**\n✅ Click shield icon in address bar\n✅ Disable protection for our site\n✅ Or add to exceptions\n\n---\n\n**🔵 Safari Issues:**\n\n**Problem: Features Not Working**\n✅ Enable JavaScript (Preferences > Security)\n✅ Disable content blockers for site\n✅ Clear website data\n\n**Problem: Cookie Issues**\n✅ Safari > Preferences > Privacy\n✅ Uncheck \"Block all cookies\"\n✅ Allow cookies from our site\n\n---\n\n**🔵 Edge Issues:**\n\n**Problem: Compatibility Mode**\n✅ Don't use IE mode for our site\n✅ Use standard Edge mode\n\n**Problem: SmartScreen Blocking**\n✅ Add site to trusted list\n✅ Allow downloads if needed\n\n---\n\n**Required Browser Settings:**\n\n✅ **JavaScript:** Enabled (required)\n✅ **Cookies:** Enabled (required)\n✅ **Pop-ups:** Allowed for our domain\n✅ **Local Storage:** Enabled\n✅ **WebSockets:** Enabled (for real-time features)\n\n---\n\n**Enable JavaScript:**\n\n**Chrome:**\n1. Settings > Privacy and security\n2. Site Settings > JavaScript\n3. Select \"Allowed\"\n\n**Firefox:**\n1. about:config\n2. Search: javascript.enabled\n3. Set to: true\n\n**Safari:**\n1. Preferences > Security\n2. Check \"Enable JavaScript\"\n\n---\n\n**Enable Cookies:**\n\n**Chrome:**\n1. Settings > Privacy and security\n2. Cookies and other site data\n3. Select \"Allow all cookies\"\n\n**Firefox:**\n1. Settings > Privacy & Security\n2. Under Cookies and Site Data\n3. Uncheck \"Delete cookies and site data\"\n\n**Safari:**\n1. Preferences > Privacy\n2. Uncheck \"Block all cookies\"\n\n---\n\n**Browser Extensions to Avoid:**\n\n⚠️ **May Cause Issues:**\n• Ad blockers (whitelist our site)\n• Privacy extensions (adjust settings)\n• Script blockers (allow our domain)\n• Old/unmaintained extensions\n\n✅ **Safe Extensions:**\n• Password managers\n• Grammar checkers\n• Accessibility tools\n\n---\n\n**Update Your Browser:**\n\n**Why Update?**\n• 🔒 Security patches\n• 🚀 Performance improvements\n• ✨ New features\n• 🐛 Bug fixes\n• ✅ Better compatibility\n\n**How to Update:**\n\nMost browsers auto-update, but you can:\n1. Check browser version (see above)\n2. Download latest from official site\n3. Install and restart\n\n---\n\n**Mobile Browser Support:**\n\n**📱 iOS (iPhone/iPad):**\n• Safari 14+\n• Chrome for iOS\n• Firefox for iOS\n• Edge for iOS\n\n**📱 Android:**\n• Chrome 90+\n• Firefox 88+\n• Samsung Internet\n• Edge for Android\n\n---\n\n**Progressive Web App (PWA):**\n\n**Install Our App:**\n1. Visit site in Chrome/Edge\n2. Click install icon in address bar\n3. Or Menu > Install app\n4. Works like native app!\n\n**Benefits:**\n• Offline access\n• Desktop shortcut\n• Push notifications\n• Better performance\n\n---\n\n**Troubleshooting Steps:**\n\n**If Site Not Working:**\n\n1️⃣ **Update Browser**\n• Get latest version\n\n2️⃣ **Clear Cache**\n• Ctrl+Shift+Delete\n• Select all time\n• Clear everything\n\n3️⃣ **Disable Extensions**\n• Test in incognito/private mode\n\n4️⃣ **Check Settings**\n• Enable JavaScript\n• Enable cookies\n• Allow pop-ups\n\n5️⃣ **Try Different Browser**\n• Test in Chrome\n• Compare results\n\n6️⃣ **Reset Browser**\n• Settings > Reset settings\n• Restore defaults\n\n---\n\n**🆘 Need Help?**\n\n**Contact Support:**\n📧 support@company.com\n💬 Live chat: 9am-5pm EST\n\n**Include:**\n• Browser name and version\n• Operating system\n• Error messages/screenshots\n• What you were trying to do\n\n**Quick Links:**\n🌐 Browser test: whatismybrowser.com\n🔧 Compatibility check: tools.company.com/browser-check\n\nGet the best experience with an updated browser! 🚀"
+  }
+]

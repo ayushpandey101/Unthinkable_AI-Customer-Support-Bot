@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Customer Support - Powered by Gemini</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" aria-label="Toggle Dark Mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Website Content -->
+    <div class="website-container">
+        <div class="website-content">
+            <!-- Logo Badge -->
+            <div class="assignment-badge">
+                <i class="fas fa-brain"></i>
+                <span>Assignment Project</span>
+            </div>
+            
+            <h1>Assignment of <span class="highlight">Unthinkable</span></h1>
+            <h2 class="subtitle">AI-Assistance Chatbot</h2>
+            <p class="main-description">Experience intelligent customer support powered by Google Gemini AI. Get instant, accurate answers to your questions 24/7.</p>
+            
+            <div class="cta-section">
+                <button class="cta-button primary" onclick="toggleChat()">
+                    <i class="fas fa-robot"></i>
+                    <span>Try AI Assistant</span>
+                </button>
+                <button class="cta-button secondary" onclick="scrollToFeatures()">
+                    <i class="fas fa-arrow-down"></i>
+                    <span>Learn More</span>
+                </button>
+            </div>
+            
+            <div class="stats-section">
+                <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <div class="stat-value">24/7</div>
+                    <div class="stat-label">Available</div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-zap"></i>
+                    <div class="stat-value">&lt;2s</div>
+                    <div class="stat-label">Response Time</div>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-brain"></i>
+                    <div class="stat-value">AI</div>
+                    <div class="stat-label">Powered by Gemini</div>
+                </div>
+            </div>
+            
+            <div class="features-section" id="features">
+                <h3 class="section-title">
+                    <i class="fas fa-sparkles"></i>
+                    Key Features
+                </h3>
+                
+                <div class="website-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>Smart AI Assistant</h3>
+                        <p>Advanced conversational AI that understands context and provides intelligent, relevant responses to your queries</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Instant Solutions</h3>
+                        <p>Get immediate help with account issues, password resets, billing questions, and technical troubleshooting</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Secure & Reliable</h3>
+                        <p>Enterprise-grade security with encrypted conversations. Your privacy and data protection are our priority</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3>Natural Language</h3>
+                        <p>Communicate naturally in plain language. No complex commands or technical jargon required</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Continuous Learning</h3>
+                        <p>Self-improving AI that learns from interactions to provide increasingly accurate and helpful responses</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Multi-Device Support</h3>
+                        <p>Access support seamlessly across desktop, tablet, and mobile devices with responsive design</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tech-stack">
+                <h4>Built With Modern Technology</h4>
+                <div class="tech-badges">
+                    <span class="tech-badge">
+                        <i class="fas fa-brain"></i> Google Gemini AI
+                    </span>
+                    <span class="tech-badge">
+                        <i class="fab fa-python"></i> Python Flask
+                    </span>
+                    <span class="tech-badge">
+                        <i class="fas fa-code"></i> JavaScript
+                    </span>
+                    <span class="tech-badge">
+                        <i class="fas fa-database"></i> SQLite
+                    </span>
+                </div>
+            </div>
+            
+            <footer class="website-footer">
+                <p>© 2025 Unthinkable Assignment Project | Powered by Google Gemini AI</p>
+                <p class="footer-note">Intelligent Customer Support Chatbot Demonstration</p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Floating Chatbot Widget (Minimized) -->
+    <div class="chatbot-widget" id="chatWidget">
+        <button class="chatbot-button" onclick="toggleChat()" aria-label="Open Chat">
+            <i class="fas fa-comments"></i>
+            <span class="notification-badge">1</span>
+        </button>
+    </div>
+
+    <!-- Chat Container (Expanded) -->
+    <div class="chat-container" id="chatContainer">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="header-left">
+                <div class="bot-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="header-title">
+                    <h1>AI Support Assistant</h1>
+                    <div class="header-subtitle">
+                        <span class="status-dot"></span>
+                        <span>Online • Powered by Gemini AI</span>
+                    </div>
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="minimize-button" onclick="minimizeChat()" aria-label="Minimize Chat">
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Status Bar -->
+        <div class="chat-status">
+            <div style="display: flex; align-items: center; gap: 8px;">
+                <i class="fas fa-clock" style="color: #6366f1;"></i>
+                <span id="status">Session: <strong id="sessionId">Connecting...</strong></span>
+            </div>
+            <div class="session-info">
+                <i class="fas fa-shield-check" style="color: #10b981;"></i>
+                <span>Secure</span>
+            </div>
+        </div>
+
+        <!-- Escalation Banner -->
+        <div id="escalationBanner" style="display: none;" class="escalation-banner">
+            <i class="fas fa-exclamation-triangle"></i>
+            <span>Escalated to Human Agent - They will respond shortly</span>
+        </div>
+
+        <!-- Messages Area -->
+        <div class="chat-messages" id="chatMessages">
+            <div class="welcome-message">
+                <h3><i class="fas fa-sparkles"></i> Welcome to AI Support!</h3>
+                <ul>
+                    <li onclick="sendQuickMessage('I need help with my account')">
+                        <strong>Account Recovery</strong> - Login issues, profile management
+                    </li>
+                    <li onclick="sendQuickMessage('I forgot my password and need to reset it')">
+                        <strong>Password Reset</strong> - Reset or recover your password
+                    </li>
+                    <li onclick="sendQuickMessage('I have a question about my billing')">
+                        <strong>Billing & Payments</strong> - Charges, invoices, payment methods
+                    </li>
+                    <li onclick="sendQuickMessage('I need technical support')">
+                        <strong>Technical Support</strong> - Bugs, errors, troubleshooting
+                    </li>
+                    <li onclick="sendQuickMessage('How do I use this feature?')">
+                        <strong>Feature Help</strong> - Learn about features and capabilities
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="quick-actions" id="quickActions">
+            <button class="quick-action-btn" onclick="sendQuickMessage('Reset my password')">
+                <i class="fas fa-key"></i> Reset Password
+            </button>
+            <button class="quick-action-btn" onclick="sendQuickMessage('Check my billing')">
+                <i class="fas fa-credit-card"></i> Billing
+            </button>
+            <button class="quick-action-btn" onclick="sendQuickMessage('Technical support')">
+                <i class="fas fa-tools"></i> Tech Support
+            </button>
+            <button class="quick-action-btn" onclick="sendQuickMessage('Account help')">
+                <i class="fas fa-user"></i> Account
+            </button>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-container">
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    class="chat-input" 
+                    id="messageInput" 
+                    placeholder="Type your message here..."
+                    onkeypress="handleKeyPress(event)"
+                    autocomplete="off"
+                >
+                <div class="input-actions">
+                    <button class="icon-button" title="Attach file" onclick="attachFile()">
+                        <i class="fas fa-paperclip"></i>
+                    </button>
+                </div>
+            </div>
+            <button class="send-button" id="sendBtn" onclick="sendMessage()">
+                <span>Send</span>
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="/static/script.js"></script>
+</body>
+</html>
